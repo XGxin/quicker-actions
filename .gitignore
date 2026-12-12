@@ -1,0 +1,16 @@
+# .NET build artifacts
+**/bin/
+**/obj/
+*.user
+*.suo
+.vs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / Editor
+Thumbs.db
+.DS_Store
+desktop.ini
